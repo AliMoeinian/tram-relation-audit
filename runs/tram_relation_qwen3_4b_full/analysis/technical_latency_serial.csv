@@ -1,0 +1,3 @@
+﻿model,requested,completed,failed,valid,reasoning_detected,wall_seconds,completed_per_second,http_p95_seconds,http_median_seconds,round,concurrency,output_signature_changes_vs_serial,output_signature_pairs,prompt_token_mismatches_vs_serial,prompt_token_pairs
+qwen/qwen3-4b-2507,64,64,0,64,0,11.557120199999645,5.537711721645152,0.18584220499999443,0.14320089999978336,1,1,0,64,0,64
+qwen/qwen3-4b-2507,64,64,0,64,0,11.2810371999999,5.673237209075117,0.1812367999999651,0.13679574999991928,2,1,0,64,0,64

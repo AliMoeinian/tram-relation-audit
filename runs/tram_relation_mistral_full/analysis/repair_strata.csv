@@ -1,0 +1,9 @@
+﻿stratum,contrast,n,original_only_correct,repaired_only_correct,canonical_accuracy_delta,score_signature_changes,signature_change_rate,model
+main:any_change,F-R minus F-O,69180,6721,2106,-0.06671003180109858,12746,0.18424400115640358,mistral-7b-instruct-v0.3
+main:any_change,C-R minus C-O,69180,1624,2830,0.01743278404163053,12810,0.18516912402428448,mistral-7b-instruct-v0.3
+main:duplicate_replaced,F-R minus F-O,2358,650,98,-0.2340966921119593,996,0.4223918575063613,mistral-7b-instruct-v0.3
+main:duplicate_replaced,C-R minus C-O,2358,492,130,-0.15351993214588636,824,0.34944868532654794,mistral-7b-instruct-v0.3
+main:spelling_only,F-R minus F-O,66822,6071,2008,-0.06080332824518871,11750,0.1758402921193619,mistral-7b-instruct-v0.3
+main:spelling_only,C-R minus C-O,66822,1132,2700,0.023465325790907186,11986,0.17937206309299333,mistral-7b-instruct-v0.3
+main:unchanged,F-R minus F-O,33277,220,235,0.00045076178742074107,624,0.01875169035670283,mistral-7b-instruct-v0.3
+main:unchanged,C-R minus C-O,33277,102,99,-9.015235748414821e-05,624,0.01875169035670283,mistral-7b-instruct-v0.3

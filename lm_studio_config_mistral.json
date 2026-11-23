@@ -1,0 +1,33 @@
+{
+  "base_url": "http://127.0.0.1:1234/v1",
+  "models": [
+    "mistral-7b-instruct-v0.3"
+  ],
+  "output_dir": "runs/tram_relation_mistral_full",
+  "concurrency_candidates": [
+    1,
+    4
+  ],
+  "timeout_seconds": 180,
+  "passes_per_invocation": 2,
+  "calibration_cooldown_seconds": 3,
+  "environment": {
+    "gpu": "NVIDIA TITAN RTX 24 GB (24576 MiB) - 1 GPU",
+    "driver_version": "616.64",
+    "lm_studio_version": "0.4.23 (build 1, CLI commit 07b7252)",
+    "runtime": "llama.cpp-win-x86_64-nvidia-cuda12-avx2@2.33.0 (selected GGUF runtime)",
+    "model_details": {
+      "mistral-7b-instruct-v0.3": {
+        "weights_revision_or_sha256": "sha256:14a604686cfbd9a774fcdfacf0181d6ec9e20f22da3f1290ac906dcfd964b199 (4372811776 bytes, lmstudio-community/mistral-7b-instruct-v0.3-q4_k_m-GGUF)",
+        "quantization": "Q4_K_M (GGUF)",
+        "chat_template": "GGUF-native tokenizer.chat_template, no LM Studio override; trainedForToolUse=false and no tool_use capability reported. Verified with lms log stream: rendered frozen technical prompt contains no tool preamble (prompt_tokens=95 on tram-rel-088002-71348125ad:F-R).",
+        "context_length": 8192,
+        "gpu_offload": "LM Studio auto/JIT load defaults on the 24 GB TITAN RTX (no manual --gpu value passed)",
+        "max_concurrent_predictions": 4,
+        "kv_cache": "LM Studio defaults (unified KV cache, default cache quantization); not overridden",
+        "nonthinking_evidence": "Base instruct checkpoint with no reasoning template; completion_tokens_details.reasoning_tokens=0 and empty reasoning_content in probe responses",
+        "other_inference_settings": "temperature=0, top_p=1, top_k=1, repeat_penalty=1, presence_penalty=0, frequency_penalty=0, seed=20261125, max_tokens=128, stream=false; JIT model loading with 3600 s TTL; no tools, presets or system overrides in LM Studio"
+      }
+    }
+  }
+}

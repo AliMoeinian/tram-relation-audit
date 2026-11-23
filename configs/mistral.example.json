@@ -1,0 +1,33 @@
+{
+  "base_url": "http://127.0.0.1:1234/v1",
+  "models": [
+    "mistral-7b-instruct-v0.3"
+  ],
+  "output_dir": "reproduction/mistral",
+  "concurrency_candidates": [
+    1,
+    4
+  ],
+  "timeout_seconds": 180,
+  "passes_per_invocation": 2,
+  "calibration_cooldown_seconds": 3,
+  "environment": {
+    "gpu": "Reference run: NVIDIA TITAN RTX 24 GB",
+    "driver_version": "616.64",
+    "lm_studio_version": "0.4.23 (build 1)",
+    "runtime": "llama.cpp-win-x86_64-nvidia-cuda12-avx2@2.33.0",
+    "model_details": {
+      "mistral-7b-instruct-v0.3": {
+        "weights_revision_or_sha256": "sha256:14a604686cfbd9a774fcdfacf0181d6ec9e20f22da3f1290ac906dcfd964b199 (4372811776 bytes, lmstudio-community/mistral-7b-instruct-v0.3-q4_k_m-GGUF)",
+        "quantization": "Q4_K_M (GGUF)",
+        "chat_template": "Native GGUF tokenizer.chat_template with no override",
+        "context_length": 8192,
+        "gpu_offload": "LM Studio auto/JIT defaults",
+        "max_concurrent_predictions": 4,
+        "kv_cache": "LM Studio defaults",
+        "nonthinking_evidence": "Reference generation returned empty reasoning content and zero reasoning tokens",
+        "other_inference_settings": "Greedy, temperature=0, top_p=1, top_k=1, repeat_penalty=1, presence_penalty=0, frequency_penalty=0, seed=20261125, max_tokens=128, stream=false, no tools"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "configuration": {
+    "base_url": "http://127.0.0.1:1234/v1",
+    "models": [
+      "ibm/granite-3.2-8b"
+    ],
+    "output_dir": "runs/tram_relation_granite_full",
+    "concurrency_candidates": [
+      1,
+      4
+    ],
+    "timeout_seconds": 180,
+    "passes_per_invocation": 2,
+    "calibration_cooldown_seconds": 3,
+    "environment": {
+      "gpu": "NVIDIA TITAN RTX 24 GB (24576 MiB) - 1 GPU",
+      "driver_version": "616.64",
+      "lm_studio_version": "0.4.23 (build 1, CLI commit 07b7252)",
+      "runtime": "llama.cpp-win-x86_64-nvidia-cuda12-avx2@2.33.0 (selected GGUF runtime; pinned in .lmstudio/.internal/backend-preferences-v1.json, matching the earlier pinned runs)",
+      "model_details": {
+        "ibm/granite-3.2-8b": {
+          "weights_revision_or_sha256": "sha256:0751a36ec6a77c14f7cdb0f88d8747d45ca56adad5db13c3e67c5d20dc04536b (4942858848 bytes, lmstudio-community/granite-3.2-8b-instruct-GGUF Q4_K_M; indexed as ibm/granite-3.2-8b@q4_k_m, architecture granite, per lms ls --json)",
+          "quantization": "Q4_K_M (GGUF, 4 bits per weight)",
+          "chat_template": "GGUF-native Granite tokenizer.chat_template, no LM Studio override; capabilities report trained_for_tool_use=false and no tools array is sent in any request. Verified with a direct frozen-style probe: prompt_tokens=70, completion 'A', finish_reason=stop, tool_calls=[].",
+          "context_length": 8192,
+          "gpu_offload": "LM Studio auto/JIT load defaults on the 24 GB TITAN RTX (no manual --gpu value passed)",
+          "max_concurrent_predictions": 4,
+          "kv_cache": "LM Studio defaults (unified KV cache with parallel=4, default cache quantization); not overridden",
+          "nonthinking_evidence": "Granite 3.2 8B Instruct non-thinking checkpoint; probe completion returned reasoning_content='', completion_tokens_details.reasoning_tokens=0, no tool_calls and no think markers in content",
+          "other_inference_settings": "temperature=0, top_p=1, top_k=1, repeat_penalty=1, presence_penalty=0, frequency_penalty=0, seed=20261125, max_tokens=128, stream=false; JIT model loading with 3600 s TTL; no tools, presets or system overrides in LM Studio"
+        }
+      }
+    }
+  },
+  "answer_policy": "letter-or-exact-option-echo-v1",
+  "data_hashes": {
+    "relation.zip": "62a6f39e1f3aab3f55086a11fd611184676b7a36d8494f48a4c715c600536dc7",
+    "previous_splits.json": "2a516cd0f1b99da09c8a5ea41e1aa64b23d0f97da3dc7c4e4e13f20bbdcdd8bd",
+    "full_inputs.py": "0f0d89060b927019bdadd4f38daace2f82418a76e651cd466662ffabe1698a52",
+    "tram_source.py": "40c4388c0bfbcb83511717695dde0ddd5c21901a736d0150aaa8d5e880683c13"
+  },
+  "runner_sha256": "ac4f18e69c9778d8d8b1bc38138bada303384dd195c8b7b83f63efd43ff0a653",
+  "scorer_sha256": "236e2a2f9155f8681ff2a48bc549cea633c3586b05e059692f490782b1854eac",
+  "items_per_condition": 102457,
+  "model": "ibm/granite-3.2-8b"
+}

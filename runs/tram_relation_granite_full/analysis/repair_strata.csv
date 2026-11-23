@@ -1,0 +1,9 @@
+﻿stratum,contrast,n,original_only_correct,repaired_only_correct,canonical_accuracy_delta,score_signature_changes,signature_change_rate,model
+main:any_change,F-R minus F-O,69180,5640,4811,-0.011983232148019659,13052,0.1886672448684591,ibm/granite-3.2-8b
+main:any_change,C-R minus C-O,69180,5848,3463,-0.03447528187337381,11493,0.16613183000867301,ibm/granite-3.2-8b
+main:duplicate_replaced,F-R minus F-O,2358,1035,21,-0.4300254452926209,1146,0.4860050890585242,ibm/granite-3.2-8b
+main:duplicate_replaced,C-R minus C-O,2358,1157,37,-0.47497879558948264,524,0.2222222222222222,ibm/granite-3.2-8b
+main:spelling_only,F-R minus F-O,66822,4605,4790,0.0027685492801771874,11906,0.17817485259345725,ibm/granite-3.2-8b
+main:spelling_only,C-R minus C-O,66822,4691,3426,-0.01893089102391428,10969,0.1641525246176409,ibm/granite-3.2-8b
+main:unchanged,F-R minus F-O,33277,248,247,-3.0050785828049403e-05,589,0.0176999128527211,ibm/granite-3.2-8b
+main:unchanged,C-R minus C-O,33277,284,276,-0.00024040628662439523,746,0.022417886227724854,ibm/granite-3.2-8b

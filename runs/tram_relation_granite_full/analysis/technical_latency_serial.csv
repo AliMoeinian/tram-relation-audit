@@ -1,0 +1,3 @@
+﻿model,requested,completed,failed,valid,reasoning_detected,wall_seconds,completed_per_second,http_p95_seconds,http_median_seconds,round,concurrency,output_signature_changes_vs_serial,output_signature_pairs,prompt_token_mismatches_vs_serial,prompt_token_pairs
+ibm/granite-3.2-8b,64,64,0,64,0,8.656423799999175,7.39335336146621,0.14510208000210692,0.10607820000586798,1,1,0,64,0,64
+ibm/granite-3.2-8b,64,64,0,64,0,7.83974360000866,8.163532286939754,0.12860309000025152,0.09171439999772701,2,1,0,64,0,64

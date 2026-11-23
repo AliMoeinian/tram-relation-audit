@@ -1,0 +1,9 @@
+﻿stratum,contrast,n,original_only_correct,repaired_only_correct,canonical_accuracy_delta,score_signature_changes,signature_change_rate,model
+main:any_change,F-R minus F-O,69180,5606,6439,0.012041052327262214,14391,0.2080225498699046,qwen/qwen3-4b-2507
+main:any_change,C-R minus C-O,69180,4812,10747,0.08579069095114195,19018,0.2749060422087308,qwen/qwen3-4b-2507
+main:duplicate_replaced,F-R minus F-O,2358,911,28,-0.3744698897370653,1024,0.4342663273960984,qwen/qwen3-4b-2507
+main:duplicate_replaced,C-R minus C-O,2358,1480,50,-0.6064461407972859,1574,0.6675148430873622,qwen/qwen3-4b-2507
+main:spelling_only,F-R minus F-O,66822,4695,6411,0.025680165215048935,13367,0.20003890934123492,qwen/qwen3-4b-2507
+main:spelling_only,C-R minus C-O,66822,3332,10697,0.11021819161354045,17444,0.26105174942384246,qwen/qwen3-4b-2507
+main:unchanged,F-R minus F-O,33277,142,165,0.0006911680740451363,374,0.011238993899690478,qwen/qwen3-4b-2507
+main:unchanged,C-R minus C-O,33277,73,79,0.00018030471496829643,229,0.006881629954623314,qwen/qwen3-4b-2507

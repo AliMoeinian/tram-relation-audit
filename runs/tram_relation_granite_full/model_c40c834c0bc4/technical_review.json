@@ -1,0 +1,40 @@
+{
+  "model": "ibm/granite-3.2-8b",
+  "completed": 160,
+  "valid": 160,
+  "valid_rate": 1.0,
+  "finish_reasons": {
+    "stop": 160
+  },
+  "flags": [],
+  "approvals": [],
+  "answer_policy": "letter-or-exact-option-echo-v1",
+  "answer_formats": {
+    "single_letter": 160
+  },
+  "strict_valid": 160,
+  "ready_for_evaluation": true,
+  "by_condition": {
+    "F-O": {
+      "n": 40,
+      "valid": 40,
+      "length": 0
+    },
+    "F-R": {
+      "n": 40,
+      "valid": 40,
+      "length": 0
+    },
+    "C-O": {
+      "n": 40,
+      "valid": 40,
+      "length": 0
+    },
+    "C-R": {
+      "n": 40,
+      "valid": 40,
+      "length": 0
+    }
+  },
+  "invalid_examples": []
+}
